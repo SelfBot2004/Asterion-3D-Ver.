@@ -23,9 +23,9 @@ Reviewed 12 December 2026. Seventeen supplied frames were inspected. This regist
 
 ## Public sources checked
 
-- [NASASpaceflight’s Colleen Liedtke photo listing](https://shop.nasaspaceflight.com/products/slightly-used-raptor-3-engines) credits the photographer and dates its own photograph to 17 March 2026. It is a strong provenance lead for 24686; do not assume every crop with the watermark is that exact frame.
+- [NASASpaceflight’s Colleen Liedtke photo listing](https://shop.nasaspaceflight.com/products/slightly-used-raptor-3-engines) credits the photographer and dates its own photograph to 17 March 2026. The listing image shows a different view from 24686. The watermark is visible in the upload, but its exact original publication, date and vehicle remain unconfirmed.
 - [SpaceX Flight 12 media page](https://www.spacex.com/launches/starship-flight-12) is operator-published context for identifying the generation, not proof that an unlabeled upload shows that vehicle.
-- [Annotated lineup reproduction](https://www.teslaoracle.com/wp-content/uploads/2024/08/Raptor-3-2-1-Side-by-Side-1024x644.jpg) is a comparison copy, not the untouched original. [Related SpaceX post](https://x.com/SpaceX/status/1819795288116330594) and the [SpaceX April 2024 update](https://x.com/SpaceX/status/1776669097490776563) are provenance leads; their original media could not be directly confirmed in this pass. None of these links grants reuse rights.
+- [Annotated lineup reproduction](https://www.teslaoracle.com/wp-content/uploads/2024/08/Raptor-3-2-1-Side-by-Side-1024x644.jpg) is a comparison copy, not the untouched original. [Related SpaceX post](https://x.com/SpaceX/status/1819795288116330594) and the [SpaceX April 2024 update](https://x.com/SpaceX/status/1776669097490776563) are provenance leads; their original media could not be directly confirmed in this pass. The [standalone reveal post](https://x.com/elonmusk/status/1819551225504768286) and the [SpaceX photo-set post](https://x.com/SpaceX/status/1819772716339339664) are leads for the white “1” images, not confirmed matches. None of these links grants reuse rights.
 
 ## Art decisions and pass/fail checks
 

@@ -2,6 +2,8 @@
 
 This is the **documentation index** for the Asterion 3D display assets. The public repository does not host the Blender masters, model exports, release APK or reference images. Paths below describe the project layout to use when assembling the private asset pack, not a claim that the files are published here.
 
+For dated Ship 28 photo evidence, material decisions and proportion checks, see [Ship 28 exterior visual research](SHIP28_VISUAL_RESEARCH.md).
+
 ## Load order
 
 1. **Vehicle entry:** select one ship variant and one matching booster display. Select a single detail tier for each, never all their Blender collections at once.
